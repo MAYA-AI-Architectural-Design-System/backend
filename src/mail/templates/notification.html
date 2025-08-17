@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maya AI - Notification</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 min-h-screen flex items-center justify-center p-4">
+    <div
+      class="max-w-2xl w-full bg-white rounded-2xl shadow-2xl overflow-hidden border border-gray-200"
+    >
+      <!-- Header with Logo -->
+      <div
+        class="bg-gradient-to-br from-gray-900 to-black px-8 py-12 text-center"
+      >
+        <div class="flex flex-col items-center space-y-6">
+          <!-- Logo -->
+          <div class="w-20 h-20 bg-white rounded-2xl p-4 shadow-lg">
+            <img
+              src="cid:logo"
+              alt="Maya AI Logo"
+              class="w-full h-full object-contain"
+            />
+          </div>
+
+          <!-- Brand Name -->
+          <div class="text-center">
+            <h1 class="text-4xl font-black text-white tracking-tight mb-2">
+              MayaAI
+            </h1>
+            <p
+              class="text-gray-300 text-sm font-medium tracking-widest uppercase"
+            >
+              Architectural
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Notification Content -->
+      <div class="px-8 py-12">
+        <!-- Notification Icon -->
+        <div class="text-center mb-8">
+          <div
+            class="inline-flex items-center justify-center w-16 h-16 bg-blue-100 rounded-full mb-4"
+          >
+            <svg
+              class="w-8 h-8 text-blue-600"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+              ></path>
+            </svg>
+          </div>
+          <h2 class="text-2xl font-bold text-gray-900 mb-2">Notification</h2>
+          <p class="text-gray-600">Important information from Maya AI</p>
+        </div>
+
+        <!-- Message Content -->
+        <div class="bg-gray-50 rounded-xl p-6 mb-8">
+          <div class="prose prose-gray max-w-none">
+            <p class="text-gray-700 text-lg leading-relaxed mb-4">
+              Hello {{userName}},
+            </p>
+            <p class="text-gray-700 text-lg leading-relaxed mb-4">
+              {{message}}
+            </p>
+            <p class="text-gray-700 text-lg leading-relaxed">
+              Thank you for using Maya AI.
+            </p>
+          </div>
+        </div>
+
+        <!-- Additional Info -->
+        <div class="bg-blue-50 border border-blue-200 rounded-xl p-6">
+          <div class="flex items-start space-x-3">
+            <svg
+              class="w-5 h-5 text-blue-600 mt-0.5 flex-shrink-0"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+              ></path>
+            </svg>
+            <div>
+              <h3 class="text-sm font-semibold text-blue-900 mb-1">
+                Security Notice
+              </h3>
+              <p class="text-sm text-blue-700">
+                This is an automated notification from Maya AI. If you have any
+                questions, please contact our support team.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="bg-gray-900 px-8 py-8 text-center">
+        <div class="flex flex-col items-center space-y-4">
+          <!-- Logo in Footer -->
+          <div class="w-12 h-12 bg-white rounded-xl p-2">
+            <img
+              src="cid:logo"
+              alt="Maya AI Logo"
+              class="w-full h-full object-contain"
+            />
+          </div>
+
+          <!-- Footer Text -->
+          <div class="text-center">
+            <p class="text-gray-400 text-sm mb-2">
+              © 2024 Maya AI. All rights reserved.
+            </p>
+            <p class="text-gray-500 text-xs">
+              This email was sent to {{userEmail}}<br />
+              If you have any questions, contact us at support@mayaai.com
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

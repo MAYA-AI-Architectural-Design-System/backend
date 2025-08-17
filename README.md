@@ -42,26 +42,31 @@
 ## 🛠️ Tech Stack
 
 ### **Backend Framework**
+
 - **NestJS 11.1.3** - Progressive Node.js framework for building scalable server-side applications
 - **TypeScript 5.7.3** - Typed JavaScript for better development experience
 
 ### **Database & ORM**
+
 - **PostgreSQL 8.16.3** - Advanced open-source relational database
 - **TypeORM 0.3.25** - Object-Relational Mapping for TypeScript and JavaScript
 
 ### **Authentication & Security**
+
 - **Passport.js** - Authentication middleware for Node.js
 - **JWT** - JSON Web Tokens for stateless authentication
 - **bcrypt** - Password hashing library
 - **Helmet** - Security middleware for Express
 
 ### **External Services**
+
 - **Cloudinary** - Cloud-based image and video management
 - **Nodemailer** - Email sending library
 - **Google OAuth 2.0** - Google authentication integration
 - **GitHub OAuth** - GitHub authentication integration
 
 ### **Development Tools**
+
 - **ESLint** - Code linting and formatting
 - **Prettier** - Code formatter
 - **Jest** - Testing framework
@@ -149,11 +154,13 @@ maya-backend/
 ## ⚡ Quick Start
 
 ### Prerequisites
+
 - **Node.js** (v18 or higher)
 - **PostgreSQL** (v12 or higher)
 - **npm** or **yarn** package manager
 
 ### Quick Setup
+
 ```bash
 # Clone the repository
 git clone https://github.com/MAYA-AI-Architectural-Design-System/backend.git
@@ -173,17 +180,20 @@ npm run start:dev
 ## 🔧 Installation
 
 ### 1. Clone the Repository
+
 ```bash
 git clone https://github.com/MAYA-AI-Architectural-Design-System/backend.git
 cd backend
 ```
 
 ### 2. Install Dependencies
+
 ```bash
 npm install
 ```
 
 ### 3. Environment Setup
+
 ```bash
 # Copy environment template
 cp .env.example .env
@@ -193,6 +203,7 @@ nano .env
 ```
 
 ### 4. Database Setup
+
 ```bash
 # Create PostgreSQL database
 createdb maya_ai_backend
@@ -203,6 +214,7 @@ CREATE DATABASE maya_ai_backend;
 ```
 
 ### 5. Run Database Migrations
+
 ```bash
 # The application uses auto-synchronization in development
 # For production, use proper migrations
@@ -263,11 +275,13 @@ GEMINI_API_KEY=your_gemini_api_key
 ### PostgreSQL Installation
 
 #### Windows
+
 1. Download from [PostgreSQL Official Website](https://www.postgresql.org/download/windows/)
 2. Install with default settings
 3. Remember the password you set for the `postgres` user
 
 #### macOS
+
 ```bash
 # Using Homebrew
 brew install postgresql
@@ -278,6 +292,7 @@ createdb maya_ai_backend
 ```
 
 #### Linux (Ubuntu/Debian)
+
 ```bash
 sudo apt update
 sudo apt install postgresql postgresql-contrib
@@ -295,6 +310,7 @@ GRANT ALL PRIVILEGES ON DATABASE maya_ai_backend TO maya_user;
 ```
 
 ### Database Connection Test
+
 ```bash
 # Test connection
 psql -h localhost -U postgres -d maya_ai_backend
@@ -303,6 +319,7 @@ psql -h localhost -U postgres -d maya_ai_backend
 ## 🚀 Running the Application
 
 ### Development Mode
+
 ```bash
 # Start with hot reload
 npm run start:dev
@@ -312,6 +329,7 @@ npm run start:debug
 ```
 
 ### Production Mode
+
 ```bash
 # Build the application
 npm run build
@@ -321,6 +339,7 @@ npm run start:prod
 ```
 
 ### Other Commands
+
 ```bash
 # Format code
 npm run format
@@ -351,6 +370,7 @@ Once the application is running, you can access the interactive API documentatio
 ### API Endpoints Overview
 
 #### Authentication (`/auth`)
+
 - `POST /auth/signup` - User registration
 - `POST /auth/login` - User login
 - `POST /auth/forgot-password` - Password reset request
@@ -359,11 +379,13 @@ Once the application is running, you can access the interactive API documentatio
 - `GET /auth/github` - GitHub OAuth login
 
 #### Users (`/users`)
+
 - `GET /users/profile` - Get user profile
 - `PUT /users/profile` - Update user profile
 - `PUT /users/change-password` - Change password
 
 #### Projects (`/projects`)
+
 - `POST /projects` - Create new project
 - `GET /projects` - Get user projects
 - `GET /projects/:id` - Get specific project
@@ -371,6 +393,7 @@ Once the application is running, you can access the interactive API documentatio
 - `DELETE /projects/:id` - Delete project
 
 #### Admin (`/admin`)
+
 - `POST /admin/auth/signup` - Admin registration
 - `POST /admin/auth/login` - Admin login
 - `GET /admin/users` - Get all users
@@ -378,6 +401,7 @@ Once the application is running, you can access the interactive API documentatio
 - `POST /admin/broadcast-email` - Send broadcast emails
 
 #### Chat (`/chat`)
+
 - `POST /chat` - Create new chat
 - `GET /chat` - Get user chats
 - `POST /chat/:id/messages` - Send message
@@ -386,6 +410,7 @@ Once the application is running, you can access the interactive API documentatio
 ## 🧪 Testing
 
 ### Running Tests
+
 ```bash
 # Unit tests
 npm run test
@@ -404,6 +429,7 @@ npm run test:debug
 ```
 
 ### Test Structure
+
 - **Unit Tests**: `*.spec.ts` files alongside source code
 - **E2E Tests**: Located in `test/` directory
 - **Test Configuration**: `jest-e2e.json` for E2E tests
@@ -411,9 +437,11 @@ npm run test:debug
 ## 📦 Project Modules
 
 ### 1. **Auth Module** (`src/auth/`)
+
 Handles user authentication, registration, and OAuth integration.
 
 **Key Features:**
+
 - JWT-based authentication
 - Google OAuth 2.0 integration
 - GitHub OAuth integration
@@ -421,18 +449,22 @@ Handles user authentication, registration, and OAuth integration.
 - Role-based access control
 
 ### 2. **Users Module** (`src/users/`)
+
 Manages user profiles, settings, and account information.
 
 **Key Features:**
+
 - User CRUD operations
 - Profile management
 - Password change functionality
 - User filtering and search
 
 ### 3. **Projects Module** (`src/projects/`)
+
 Core module for architectural project management.
 
 **Key Features:**
+
 - Project creation and management
 - Interior and exterior design management
 - Floor planning
@@ -440,18 +472,22 @@ Core module for architectural project management.
 - Project export functionality
 
 ### 4. **Chat Module** (`src/chat/`)
+
 AI-powered chat system for user assistance.
 
 **Key Features:**
+
 - Real-time chat functionality
 - Message history
 - AI integration capabilities
 - Chat session management
 
 ### 5. **Admin Module** (`src/admin/`)
+
 Administrative panel with advanced features.
 
 **Key Features:**
+
 - User management
 - System settings
 - Audit logging
@@ -460,9 +496,11 @@ Administrative panel with advanced features.
 - Feature flag management
 
 ### 6. **Mail Module** (`src/mail/`)
+
 Email notification system.
 
 **Key Features:**
+
 - HTML email templates
 - Automated notifications
 - Password reset emails
@@ -472,16 +510,19 @@ Email notification system.
 ## 🔐 Authentication & Security
 
 ### JWT Authentication
+
 - **Token Expiry**: Configurable (default: 1 day)
 - **Secret Key**: Environment variable `JWT_SECRET`
 - **Bearer Token**: Include in Authorization header
 
 ### OAuth Integration
+
 - **Google OAuth 2.0**: For Google account login
 - **GitHub OAuth**: For GitHub account login
 - **Callback URLs**: Configurable per environment
 
 ### Security Features
+
 - **Helmet**: Security headers middleware
 - **CORS**: Cross-origin resource sharing configuration
 - **Rate Limiting**: Request throttling (configurable)
@@ -489,6 +530,7 @@ Email notification system.
 - **Password Hashing**: bcrypt with salt rounds
 
 ### Route Protection
+
 ```typescript
 // JWT Guard for protected routes
 @UseGuards(JwtAuthGuard)
@@ -508,7 +550,9 @@ getAllUsers() {
 ## 📧 Email Integration
 
 ### Email Templates
+
 Located in `src/mail/templates/`:
+
 - `welcome.html` - New user welcome email
 - `reset-password.html` - Password reset email
 - `change-password.html` - Password change notification
@@ -517,6 +561,7 @@ Located in `src/mail/templates/`:
 - `broadcast.html` - Admin broadcast emails
 
 ### Email Configuration
+
 ```typescript
 // Environment variables
 EMAIL_USER=your_email@gmail.com
@@ -529,16 +574,18 @@ EMAIL_PASS=your_app_password
 ## ☁️ Cloud Services
 
 ### Cloudinary Integration
+
 - **Image Storage**: Cloud-based image management
 - **Transformations**: On-the-fly image processing
 - **CDN**: Global content delivery network
 
 ### Configuration
+
 ```typescript
 // Environment variables
-CLOUDINARY_CLOUD_NAME=your_cloud_name
-CLOUDINARY_API_KEY=your_api_key
-CLOUDINARY_API_SECRET=your_api_secret
+CLOUDINARY_CLOUD_NAME = your_cloud_name;
+CLOUDINARY_API_KEY = your_api_key;
+CLOUDINARY_API_SECRET = your_api_secret;
 ```
 
 ## 🤝 Contributing
@@ -546,38 +593,45 @@ CLOUDINARY_API_SECRET=your_api_secret
 We welcome contributions to MAYA AI! Here's how you can help:
 
 ### 1. Fork the Repository
+
 ```bash
 git clone https://github.com/YOUR_USERNAME/backend.git
 cd backend
 ```
 
 ### 2. Create a Feature Branch
+
 ```bash
 git checkout -b feature/amazing-feature
 ```
 
 ### 3. Make Your Changes
+
 - Follow the existing code style
 - Add tests for new functionality
 - Update documentation as needed
 
 ### 4. Commit Your Changes
+
 ```bash
 git commit -m 'Add amazing feature'
 ```
 
 ### 5. Push to Your Fork
+
 ```bash
 git push origin feature/amazing-feature
 ```
 
 ### 6. Create a Pull Request
+
 - Go to the original repository
 - Click "New Pull Request"
 - Select your feature branch
 - Add description of changes
 
 ### Development Guidelines
+
 - **Code Style**: Use Prettier and ESLint
 - **Testing**: Maintain test coverage above 80%
 - **Documentation**: Update README for new features
@@ -605,4 +659,4 @@ This project is currently **UNLICENSED**. All rights reserved.
 
 **Built with ❤️ by the MAYA AI Team**
 
-*Last updated: January 2025*
+_Last updated: January 2025_
